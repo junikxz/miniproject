@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+    <item
+            android:id="@+id/tabunganFragment"
+            android:icon="@drawable/ic_savings"
+            android:title="Tabungan" />
+    <item
+            android:id="@+id/investasiFragment"
+            android:icon="@drawable/ic_investment"
+            android:title="Investasi" />
+    <item
+            android:id="@+id/historyFragment"
+            android:icon="@drawable/ic_history"
+            android:title="History" />
+</menu>
